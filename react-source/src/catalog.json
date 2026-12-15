@@ -1,0 +1,10 @@
+{
+"Flights":{"rate":4350,"names":["IndiGo","Air India","Akasa Air","Air India Express","SpiceJet","IndiGo Connect"]},
+"Hotels":{"rate":2700,"names":["Garden Residency","Grand Courtyard","Lakeview Suites","Palms Retreat","Regal House","Blue Orchid"]},
+"Villas":{"rate":3800,"names":["Cedar Villa","Palm Homestay","Willow Villa","Anaya Homestay"]},
+"Holidays":{"rate":10800,"names":["Discovery","Slow escape","Signature","Explorer","Highlights","Retreat"]},
+"Trains":{"rate":860,"names":["Intercity Express","Superfast Express","Rajdhani Express"]},
+"Buses":{"rate":720,"names":["GreenLine","VRL Travels","Orange Tours","City Link"]},
+"Cabs":{"rate":15,"names":["Swift • Hatchback","Dzire • Sedan","Innova • SUV"]},
+"Activities":{"rate":900,"names":["Adventure trail","Sightseeing walk","Water sports","Guided trekking","City tour"]}
+}

@@ -1,0 +1,16 @@
+LET’S GO | VS CODE LIVE SERVER
+
+1. Extract all files. Keep the assets folder and images beside index.html.
+2. In VS Code, select File > Open Folder and open this extracted folder.
+3. Install Live Server by Ritwick Dey if needed.
+4. Right-click the index.html next to this file and choose Open with Live Server.
+
+The app is ready to use. No npm commands are needed to run this copy.
+Bookings and payments are simulated.
+
+Optional editing
+The react-source folder contains the editable React project. The index.html
+inside that subfolder is for Vite. See react-source/README.md for editing.
+
+Use Login / Sign up > Demo admin to open the administrative tools.
+All data is local to your browser. Use fictional traveller details.
